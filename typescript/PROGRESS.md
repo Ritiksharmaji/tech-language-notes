@@ -4,6 +4,7 @@ Newest entries at the top.
 
 | Date       | Topic | Notes / Link to example |
 |------------|-------|-------------------------|
+| 2026-12-07 | GfG TypeScript Exercises section (1 topics) | [07-typescript-exercises/](geeksforgeeks-notes/07-typescript-exercises/) |
 | 2026-12-07 | GfG Advanced TypeScript section (6 topics) | [06-advanced-typescript/](geeksforgeeks-notes/06-advanced-typescript/) |
 | 2026-12-07 | GfG Modules & Configuration section (5 topics) | [05-modules-and-configuration/](geeksforgeeks-notes/05-modules-and-configuration/) |
 | 2026-12-07 | GfG Generics & Type Safety section (4 topics) | [04-generics-and-type-safety/](geeksforgeeks-notes/04-generics-and-type-safety/) |
