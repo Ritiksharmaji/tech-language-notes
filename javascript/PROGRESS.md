@@ -4,6 +4,7 @@ Newest entries at the top.
 
 | Date       | Topic | Notes / Link to example |
 |------------|-------|-------------------------|
+| 2026-12-07 | GfG OOP section (4 topics) | [04-oop/](geeksforgeeks-notes/04-oop/) |
 | 2026-12-07 | GfG Function & Object section (5 topics) | [03-function-and-object/](geeksforgeeks-notes/03-function-and-object/) |
 | 2026-12-07 | GfG Array & String section (4 topics) | [02-array-and-string/](geeksforgeeks-notes/02-array-and-string/) |
 | 2026-12-07 | GfG JavaScript Basics section (4 topics) | [01-javascript-basics/](geeksforgeeks-notes/01-javascript-basics/) |
