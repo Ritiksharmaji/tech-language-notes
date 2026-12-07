@@ -4,8 +4,8 @@ Personal notes, progress logs, and practice code for the programming languages I
 
 | Language   | Folder                        | Status      |
 |------------|-------------------------------|-------------|
-| TypeScript | [`typescript/`](typescript/)  | In progress |
-| JavaScript | [`javascript/`](javascript/)  | Planned     |
+| TypeScript | [`typescript/`](typescript/)  | GeeksforGeeks notes complete (7 sections) |
+| JavaScript | [`javascript/`](javascript/)  | GeeksforGeeks notes complete (8 sections + exercises) |
 | Java       | [`java/`](java/)              | Planned     |
 
 ## Repo layout
