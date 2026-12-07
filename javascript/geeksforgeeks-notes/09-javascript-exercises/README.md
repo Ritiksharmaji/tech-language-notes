@@ -4,6 +4,6 @@ Original practice questions for every section above (GeeksforGeeks has no exerci
 
 ## Topics
 
-- [ ] Practice Questions and Solutions → `01-practice-questions-and-solutions.md`
+- [x] Practice Questions and Solutions → [`01-practice-questions-and-solutions.md`](01-practice-questions-and-solutions.md)
 
 Start each note from [`../_template.md`](../_template.md).
