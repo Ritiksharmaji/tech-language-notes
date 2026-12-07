@@ -1,0 +1,17 @@
+# Node / TypeScript
+node_modules/
+dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# Java
+target/
+build/
+*.class
+.gradle/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
