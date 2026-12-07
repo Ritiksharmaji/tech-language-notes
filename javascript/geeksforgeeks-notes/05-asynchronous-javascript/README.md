@@ -4,10 +4,10 @@ GeeksforGeeks JavaScript tutorial — section 05.
 
 ## Topics
 
-- [ ] Asynchronous JavaScript → `01-asynchronous-javascript.md`
-- [ ] Callbacks → `02-callbacks.md`
-- [ ] Promises → `03-promises.md`
-- [ ] Event Loop → `04-event-loop.md`
-- [ ] Async Await → `05-async-await.md`
+- [x] Asynchronous JavaScript → [`01-asynchronous-javascript.md`](01-asynchronous-javascript.md)
+- [x] Callbacks → [`02-callbacks.md`](02-callbacks.md)
+- [x] Promises → [`03-promises.md`](03-promises.md)
+- [x] Event Loop → [`04-event-loop.md`](04-event-loop.md)
+- [x] Async Await → [`05-async-await.md`](05-async-await.md)
 
 Start each note from [`../_template.md`](../_template.md).
