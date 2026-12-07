@@ -4,6 +4,7 @@ Newest entries at the top.
 
 | Date       | Topic | Notes / Link to example |
 |------------|-------|-------------------------|
+| 2026-12-07 | GfG Exception Handling section (4 topics) | [06-exception-handling/](geeksforgeeks-notes/06-exception-handling/) |
 | 2026-12-07 | GfG Asynchronous JavaScript section (5 topics) | [05-asynchronous-javascript/](geeksforgeeks-notes/05-asynchronous-javascript/) |
 | 2026-12-07 | GfG OOP section (4 topics) | [04-oop/](geeksforgeeks-notes/04-oop/) |
 | 2026-12-07 | GfG Function & Object section (5 topics) | [03-function-and-object/](geeksforgeeks-notes/03-function-and-object/) |
