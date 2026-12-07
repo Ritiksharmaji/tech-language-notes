@@ -13,12 +13,20 @@ Personal notes, progress logs, and practice code for the programming languages I
 ```
 tech-language-notes/
 ├── typescript/
-│   ├── README.md      # topic checklist
-│   ├── PROGRESS.md    # dated learning log
-│   └── examples/      # small runnable practice files
+│   ├── README.md               # topic checklist
+│   ├── PROGRESS.md             # dated learning log
+│   ├── geeksforgeeks-notes/    # notes from GeeksforGeeks
+│   ├── official-docs-notes/    # notes from the official docs
+│   └── examples/               # small runnable practice files
 ├── javascript/
+│   ├── geeksforgeeks-notes/
+│   └── official-docs-notes/
 └── java/
+    ├── geeksforgeeks-notes/
+    └── official-docs-notes/
 ```
+
+Add a new platform (e.g. `w3schools-notes/`, `youtube-notes/`) as another `<platform>-notes/` folder inside the language.
 
 ## Branching
 
