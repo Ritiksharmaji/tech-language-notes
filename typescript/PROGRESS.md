@@ -4,6 +4,7 @@ Newest entries at the top.
 
 | Date       | Topic | Notes / Link to example |
 |------------|-------|-------------------------|
+| 2026-12-07 | GfG Classes & OOP section (6 topics) | [03-classes-and-oop/](geeksforgeeks-notes/03-classes-and-oop/) |
 | 2026-12-07 | GfG Functions section (8 topics) | [02-functions/](geeksforgeeks-notes/02-functions/) |
 | 2026-12-07 | GfG Basics: Type Inference | [05-type-inference.md](geeksforgeeks-notes/01-basics/05-type-inference.md) |
 | 2026-12-07 | GfG Basics: Type Annotations | [04-type-annotations.md](geeksforgeeks-notes/01-basics/04-type-annotations.md) |
