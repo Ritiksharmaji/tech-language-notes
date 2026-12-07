@@ -4,4 +4,9 @@ Newest entries at the top.
 
 | Date       | Topic | Notes / Link to example |
 |------------|-------|-------------------------|
+| 2026-12-07 | GfG Basics: Type Inference | [05-type-inference.md](geeksforgeeks-notes/01-basics/05-type-inference.md) |
+| 2026-12-07 | GfG Basics: Type Annotations | [04-type-annotations.md](geeksforgeeks-notes/01-basics/04-type-annotations.md) |
+| 2026-12-07 | GfG Basics: Data Types | [03-data-types.md](geeksforgeeks-notes/01-basics/03-data-types.md) |
+| 2026-12-07 | GfG Basics: Variables | [02-variables.md](geeksforgeeks-notes/01-basics/02-variables.md) |
+| 2026-12-07 | GfG Basics: Introduction | [01-introduction.md](geeksforgeeks-notes/01-basics/01-introduction.md) |
 | 2026-12-07 | Repo set up | Started tracking TypeScript |
