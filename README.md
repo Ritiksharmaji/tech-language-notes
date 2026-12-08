@@ -6,7 +6,7 @@ Personal notes, progress logs, and practice code for the programming languages I
 |------------|-------------------------------|-------------|
 | TypeScript | [`typescript/`](typescript/)  | GeeksforGeeks notes complete (7 sections) |
 | JavaScript | [`javascript/`](javascript/)  | GeeksforGeeks notes complete (8 sections + exercises) |
-| Java       | [`java/`](java/)              | GeeksforGeeks notes in progress (17 sections + exercises) |
+| Java       | [`java/`](java/)              | GeeksforGeeks notes complete (17 sections + exercises) |
 
 ## Repo layout
 
