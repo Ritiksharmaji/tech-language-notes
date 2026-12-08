@@ -4,6 +4,7 @@ Newest entries at the top.
 
 | Date       | Topic | Notes / Link to example |
 |------------|-------|-------------------------|
+| 2026-12-08 | GfG Arrays section (5 topics) | [03-arrays/](geeksforgeeks-notes/03-arrays/) |
 | 2026-12-08 | GfG Methods section (5 topics) | [02-methods/](geeksforgeeks-notes/02-methods/) |
 | 2026-12-08 | GfG Networking section (4 topics) | [16-networking/](geeksforgeeks-notes/16-networking/) |
 | 2026-12-08 | GfG Multithreading and Synchronization section (11 topics) | [14-multithreading/](geeksforgeeks-notes/14-multithreading/) |
