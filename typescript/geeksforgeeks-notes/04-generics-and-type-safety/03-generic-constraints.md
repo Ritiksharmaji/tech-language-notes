@@ -34,7 +34,7 @@ function greet<T extends Named>(who: T): string {
 }
 greet({ name: "Asha" });
 greet({ name: "Ravi", age: 30 });   // ✅ extra props are fine (structural)
-// greet({ age: 30 });              // ❌ Property 'name' is missing
+// greet({ age: 30 });              // ❌ Object literal may only specify known properties, and 'age' does not exist in type 'Named'
 
 function noConstraint<T>(x: T) {
   // return x.name;                 // ❌ Property 'name' does not exist on type 'T'

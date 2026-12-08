@@ -4,6 +4,7 @@ Newest entries at the top.
 
 | Date       | Topic | Notes / Link to example |
 |------------|-------|-------------------------|
+| 2026-12-08 | GfG Generics & Type Safety: JavaScript vs TypeScript companions (4) | [04-generics-and-type-safety/](geeksforgeeks-notes/04-generics-and-type-safety/) |
 | 2026-12-08 | GfG Classes & OOP: JavaScript vs TypeScript companions (6) | [03-classes-and-oop/](geeksforgeeks-notes/03-classes-and-oop/) |
 | 2026-12-08 | GfG Functions: JavaScript vs TypeScript companions (8) | [02-functions/](geeksforgeeks-notes/02-functions/) |
 | 2026-12-08 | GfG Basics: JavaScript vs TypeScript companions (5) | [01-basics/](geeksforgeeks-notes/01-basics/) |
