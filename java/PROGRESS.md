@@ -4,6 +4,7 @@ Newest entries at the top.
 
 | Date       | Topic | Notes / Link to example |
 |------------|-------|-------------------------|
+| 2026-12-08 | GfG JDBC section (8 topics) | [17-jdbc/](geeksforgeeks-notes/17-jdbc/) |
 | 2026-12-08 | GfG Java Exercises section (1 topic) | [18-java-exercises/](geeksforgeeks-notes/18-java-exercises/) |
 | 2026-12-08 | GfG File Handling section (8 topics) | [15-file-handling/](geeksforgeeks-notes/15-file-handling/) |
 | 2026-12-08 | GfG Collections section (10 topics) | [11-collections/](geeksforgeeks-notes/11-collections/) |
