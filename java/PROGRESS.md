@@ -4,6 +4,7 @@ Newest entries at the top.
 
 | Date       | Topic | Notes / Link to example |
 |------------|-------|-------------------------|
+| 2026-12-08 | GfG Memory Allocation section (7 topics) | [09-memory-allocation/](geeksforgeeks-notes/09-memory-allocation/) |
 | 2026-12-08 | GfG Strings section (7 topics) | [04-strings/](geeksforgeeks-notes/04-strings/) |
 | 2026-12-08 | GfG Arrays section (5 topics) | [03-arrays/](geeksforgeeks-notes/03-arrays/) |
 | 2026-12-08 | GfG Methods section (5 topics) | [02-methods/](geeksforgeeks-notes/02-methods/) |
