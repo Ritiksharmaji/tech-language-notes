@@ -4,6 +4,7 @@ Newest entries at the top.
 
 | Date       | Topic | Notes / Link to example |
 |------------|-------|-------------------------|
+| 2026-12-08 | GfG Regex section (4 topics) | [08-regex/](geeksforgeeks-notes/08-regex/) |
 | 2026-12-08 | GfG Exception Handling section (8 topics) | [07-exception-handling/](geeksforgeeks-notes/07-exception-handling/) |
 | 2026-12-08 | GfG Interfaces section (5 topics) | [06-interfaces/](geeksforgeeks-notes/06-interfaces/) |
 | 2026-12-08 | GfG OOP Concepts section (9 topics) | [05-oop-concepts/](geeksforgeeks-notes/05-oop-concepts/) |
