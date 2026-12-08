@@ -6,7 +6,7 @@ Personal notes, progress logs, and practice code for the programming languages I
 |------------|-------------------------------|-------------|
 | TypeScript | [`typescript/`](typescript/)  | GeeksforGeeks notes complete (7 sections) |
 | JavaScript | [`javascript/`](javascript/)  | GeeksforGeeks notes complete (8 sections + exercises) |
-| Java       | [`java/`](java/)              | Planned     |
+| Java       | [`java/`](java/)              | GeeksforGeeks notes in progress (17 sections + exercises) |
 
 ## Repo layout
 
@@ -36,6 +36,6 @@ Add a new platform (e.g. `w3schools-notes/`, `youtube-notes/`) as another `<plat
 | `develop`    | Integration branch — work lands here first                 |
 | `typescript` | Active TypeScript work (branched from `develop`)           |
 | `javascript` | Created when JavaScript work starts                        |
-| `java`       | Created when Java work starts                              |
+| `java`       | Active Java work (branched from `develop`)                 |
 
 Flow: `typescript` → PR into `develop` → PR into `main`.
