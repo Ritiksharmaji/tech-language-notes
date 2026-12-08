@@ -4,6 +4,7 @@ Newest entries at the top.
 
 | Date       | Topic | Notes / Link to example |
 |------------|-------|-------------------------|
+| 2026-12-08 | GfG Functions: JavaScript vs TypeScript companions (8) | [02-functions/](geeksforgeeks-notes/02-functions/) |
 | 2026-12-08 | GfG Basics: JavaScript vs TypeScript companions (5) | [01-basics/](geeksforgeeks-notes/01-basics/) |
 | 2026-12-07 | GfG TypeScript Exercises section (1 topics) | [07-typescript-exercises/](geeksforgeeks-notes/07-typescript-exercises/) |
 | 2026-12-07 | GfG Advanced TypeScript section (6 topics) | [06-advanced-typescript/](geeksforgeeks-notes/06-advanced-typescript/) |
