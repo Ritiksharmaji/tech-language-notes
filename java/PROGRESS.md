@@ -4,6 +4,7 @@ Newest entries at the top.
 
 | Date       | Topic | Notes / Link to example |
 |------------|-------|-------------------------|
+| 2026-12-08 | GfG Multithreading and Synchronization section (11 topics) | [14-multithreading/](geeksforgeeks-notes/14-multithreading/) |
 | 2026-12-08 | GfG Date and Time API section (7 topics) | [13-date-and-time-api/](geeksforgeeks-notes/13-date-and-time-api/) |
 | 2026-12-08 | GfG Java 8+ Features section (8 topics) | [12-java-8-features/](geeksforgeeks-notes/12-java-8-features/) |
 | 2026-12-08 | GfG Generics section (4 topics) | [10-generics/](geeksforgeeks-notes/10-generics/) |
