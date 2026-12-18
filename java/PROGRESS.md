@@ -4,6 +4,7 @@ Newest entries at the top.
 
 | Date       | Topic | Notes / Link to example |
 |------------|-------|-------------------------|
+| 2026-12-18 | JavaScript vs Java companions for all 17 sections (123 files) | [javascript-vs-java/](javascript-vs-java/) |
 | 2026-12-08 | GfG JDBC section (8 topics) | [17-jdbc/](geeksforgeeks-notes/17-jdbc/) |
 | 2026-12-08 | GfG Java Exercises section (1 topic) | [18-java-exercises/](geeksforgeeks-notes/18-java-exercises/) |
 | 2026-12-08 | GfG File Handling section (8 topics) | [15-file-handling/](geeksforgeeks-notes/15-file-handling/) |
