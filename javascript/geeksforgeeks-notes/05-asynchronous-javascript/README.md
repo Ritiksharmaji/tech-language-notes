@@ -9,5 +9,6 @@ GeeksforGeeks JavaScript tutorial — section 05.
 - [x] Promises → [`03-promises.md`](03-promises.md)
 - [x] Event Loop → [`04-event-loop.md`](04-event-loop.md)
 - [x] Async Await → [`05-async-await.md`](05-async-await.md)
+- [x] Single-Threaded but Non-Blocking (my interview notes) → [`06-single-threaded-but-non-blocking.md`](06-single-threaded-but-non-blocking.md)
 
 Start each note from [`../_template.md`](../_template.md).

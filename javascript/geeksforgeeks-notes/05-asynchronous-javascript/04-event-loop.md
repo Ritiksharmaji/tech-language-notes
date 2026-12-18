@@ -5,6 +5,7 @@
 
 ## Key points
 - The **event loop** is how one JS thread juggles async work without blocking. It's not a JS feature. The **host** (browser or Node) provides it.
+- Why "single-threaded" and "non-blocking" don't contradict each other, with `setTimeout`/`fetch` walkthroughs and the A-D-C-B interview puzzle: [06-single-threaded-but-non-blocking.md](06-single-threaded-but-non-blocking.md)
 - The parts:
 
 | Part | What lives there |
