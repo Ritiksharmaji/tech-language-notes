@@ -171,3 +171,177 @@ So `.then / .catch / .finally` always come before `setTimeout / I/O / onclick`, 
 - Optimize Long-Running Tasks: Use worker threads or child processes for CPU-intensive tasks.
 - Use Microtasks Wisely: Since microtasks execute before other queued tasks, excessive usage can delay other operations.
 - Debug Using Performance Tools: Utilize Node.js Performance Hooks and the Chrome DevTools profiler to monitor the event loop behavior.
+
+
+## ====== Async and Await in JavaScript ======
+`async` / `await` is a cleaner way to write Promise code. The code reads top to bottom like normal synchronous code, but it still does not block the main thread.
+
+Key points:
+- An `async` function **always returns a Promise**.
+- `await` pauses the async function until a Promise settles (fulfilled or rejected).
+- It is easier to read than long `.then()` / `.catch()` chains.
+- Errors are handled with a normal `try...catch`.
+- It works well for multi-step async flows (step 2 needs the result of step 1).
+
+Example: fetch data from a fake API (no network needed)
+```js
+// fake fetch: resolves with an object that has an async json()
+function fakeFetch() {
+  return Promise.resolve({
+    json: async () => ({ id: 1, name: "Asha", course: "JavaScript" }),
+  });
+}
+
+async function loadStudent() {
+  try {
+    const response = await fakeFetch();
+    const data = await response.json();
+    console.log(data);
+  } catch (err) {
+    console.log("Error:", err.message);
+  }
+}
+
+loadStudent();
+// { id: 1, name: 'Asha', course: 'JavaScript' }
+```
+
+### Syntax
+```js
+async function name() {
+  try {
+    const result = await somePromise;   // wait for the result
+    console.log(result);                // success
+  } catch (error) {
+    console.log(error.message);         // failure
+  }
+}
+```
+
+### Async Function
+Writing `async` before a function changes two things:
+- It **always returns a Promise**. If you return a plain value, JS wraps it for you, like `Promise.resolve(value)`.
+- You are allowed to use `await` inside it.
+
+```js
+const getGreeting = async () => "Hello from async";
+
+console.log(getGreeting());            // Promise { 'Hello from async' }
+getGreeting().then((msg) => console.log(msg)); // Hello from async
+```
+
+`return "x"` inside an async function is the same as `return Promise.resolve("x")`.
+
+### Await Keyword
+- `await` waits for a Promise to settle and gives you its value.
+- Use it only inside an `async` function (or at the top level of an ES module).
+- While the function is paused, **the rest of the program keeps running**. `await` pauses only that function, not JavaScript.
+
+```js
+async function show() {
+  const msg = await Promise.resolve("3: value after await");
+  console.log(msg);
+}
+
+console.log("1: before call");
+show();
+console.log("2: after call");
+
+// 1: before call
+// 2: after call
+// 3: value after await
+```
+
+Why is 3 last? `await` puts the rest of `show()` in the **microtask queue**. The sync code (`2: after call`) runs first. Once the call stack is empty, the microtask runs.
+
+### Error Handling in Async/Await
+- **resolve**: the task succeeded, so `await` gives you the value.
+- **reject**: the task failed, so `await` **throws** the reason, and `catch` receives it.
+
+```js
+function getMarks(name) {
+  return new Promise((resolve, reject) => {
+    setTimeout(() => {
+      if (name === "Ravi") resolve(88);
+      else reject(new Error(`No marks found for ${name}`));
+    }, 100);
+  });
+}
+
+async function report(name) {
+  try {
+    const marks = await getMarks(name);
+    console.log(`${name}: ${marks}`);
+  } catch (err) {
+    console.log("Error:", err.message);
+  } finally {
+    console.log("done:", name);
+  }
+}
+
+await report("Ravi");   // Ravi: 88        then done: Ravi
+await report("Asha");   // Error: No marks found for Asha   then done: Asha
+```
+
+Real API version (needs internet, so not run here):
+```js
+async function getPost() {
+  try {
+    const response = await fetch("https://jsonplaceholder.typicode.com/posts/1");
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const post = await response.json();
+    console.log(post.title);
+  } catch (err) {
+    console.log("Error:", err.message); // network failure or bad response
+  }
+}
+```
+- `await fetch(...)` sends the request without blocking.
+- `await response.json()` parses the body (this is also async).
+- `fetch` does **not** reject on 404/500, so check `response.ok` yourself (my addition).
+
+### Same task: .then() vs async/await
+```js
+const wait = (ms, v) => new Promise((r) => setTimeout(() => r(v), ms));
+
+// .then() chain
+wait(50, 2)
+  .then((a) => wait(50, a * 10))
+  .then((b) => console.log("then:", b));       // then: 20
+
+// async/await
+async function calc() {
+  const a = await wait(50, 2);
+  const b = await wait(50, a * 10);
+  console.log("await:", b);                    // await: 20
+}
+calc();
+```
+
+### Run in parallel, not one by one (my addition)
+```js
+const wait = (ms, v) => new Promise((r) => setTimeout(() => r(v), ms));
+
+async function slow() {            // about 200 ms: each await waits for the one before
+  const a = await wait(100, "A");
+  const b = await wait(100, "B");
+  return [a, b];
+}
+
+async function fast() {            // about 100 ms: both timers start together
+  const [a, b] = await Promise.all([wait(100, "A"), wait(100, "B")]);
+  return [a, b];
+}
+
+console.time("slow"); console.log(await slow()); console.timeEnd("slow");
+console.time("fast"); console.log(await fast()); console.timeEnd("fast");
+```
+
+### Common mistakes (my addition)
+- Forgetting `await`, so you get a `Promise { <pending> }` instead of the value.
+- Using `await` inside `forEach`. It does not wait. Use `for...of`, or `Promise.all` with `map`.
+- Awaiting independent tasks one after another. Use `Promise.all` to run them together.
+- No `try...catch` (or `.catch()` on the call), which leads to an "unhandled promise rejection".
+
+### One line to remember
+**`async` = the function returns a Promise. `await` = pause this function until the Promise settles, and throw if it rejects.**
