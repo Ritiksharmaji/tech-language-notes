@@ -4,6 +4,7 @@ Newest entries at the top.
 
 | Date       | Topic | Notes / Link to example |
 |------------|-------|-------------------------|
+| 2026-12-18 | Single-threaded but non-blocking (event loop interview notes) | [06-single-threaded-but-non-blocking.md](geeksforgeeks-notes/05-asynchronous-javascript/06-single-threaded-but-non-blocking.md) |
 | 2026-12-07 | GfG JavaScript Exercises section (1 topics) | [09-javascript-exercises/](geeksforgeeks-notes/09-javascript-exercises/) |
 | 2026-12-07 | GfG Advanced Topics section (5 topics) | [08-advanced-topics/](geeksforgeeks-notes/08-advanced-topics/) |
 | 2026-12-07 | GfG DOM section (4 topics) | [07-dom/](geeksforgeeks-notes/07-dom/) |

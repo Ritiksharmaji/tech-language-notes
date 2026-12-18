@@ -7,6 +7,7 @@
 - JavaScript runs on **one thread** and executes your code **line by line**. A slow line (a big loop, a long calculation) holds up everything after it. That's **blocking**.
 - **Asynchronous** code splits a slow task into two parts. You start it now, keep running the rest of the script, and handle the result **later** when it's ready. The waiting itself (timers, network, disk) is done by the runtime (browser / Node), not by your thread.
 - So JS is single-threaded but **non-blocking**. The [event loop](04-event-loop.md) decides when the "later" part gets to run.
+- How one thread can be non-blocking, step by step with an interview answer: [06-single-threaded-but-non-blocking.md](06-single-threaded-but-non-blocking.md)
 
 | | Synchronous | Asynchronous |
 |---|---|---|
