@@ -194,7 +194,9 @@ for (var i = 1; i <= 3; i++) {
 
 
 ## ===== Hoisting in JavaScript =====
-**Hoisting** means JS handles **declarations** (variables, functions, classes) **before** it runs the code, as if they were moved to the top of their scope.
+**Hoisting** refers to the behavior where JavaScript moves the declarations of variables, functions, and classes to the top of their scope during the compilation phase. This can sometimes lead to surprising results, especially when using var, let, const, or function expressions.
+
+
 
 - It applies to variable and function declarations.
 - **Only the declaration is hoisted, not the value** (initialization).
