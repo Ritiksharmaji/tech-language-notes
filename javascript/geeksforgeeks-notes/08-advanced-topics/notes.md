@@ -1,6 +1,57 @@
 ## ===== Closure in JavaScript =====
 A **closure** is a function together with the variables around it where it was **written** (its lexical environment). The function keeps those variables even **after the outer function has finished**.
 
+A **closure** is the combination of a function and its lexical environment, allowing the function to access variables from its outer scope even after the outer function has finished executing.
+
+Q. **what is lexical environment**
+
+**Answer:** A **lexical environment** is the place where JS **stores the variables of a scope**, plus a **link to its outer (parent) environment**.
+
+Each time a function is called (or a `{ }` block with `let`/`const` runs), JS creates a new lexical environment. It has two parts:
+
+| Part | What it holds |
+|---|---|
+| **Environment record** | The variables, functions and parameters declared in that scope (its own "box" of names) |
+| **Outer reference** | A link to the lexical environment **where this code was written** (its parent) |
+
+"Lexical" means **decided by where the code is written** in the file, not by where or how it is called.
+
+```
+Global environment       { college: "City College", outer: fn }   outer → null
+   ↑
+outer() environment      { student: "Asha", inner: fn }           outer → Global
+   ↑
+inner() environment      { marks: 90 }                            outer → outer()
+```
+
+```js
+const college = "City College";       // global environment
+
+function outer() {
+  const student = "Asha";             // outer()'s environment
+  function inner() {
+    const marks = 90;                 // inner()'s environment
+    console.log(marks, student, college);
+  }
+  return inner;
+}
+
+const fn = outer();                   // outer() has finished...
+fn();                                 // 90 Asha City College   ...but its environment is still alive
+```
+
+How `inner` finds each name:
+1. `marks` → found in **its own** environment record.
+2. `student` → not found → follows the outer reference to **outer()'s** environment → found.
+3. `college` → not found → goes up again to the **global** environment → found.
+4. If a name isn't found even in global, the result is a `ReferenceError`.
+
+This chain of outer references is the **scope chain**.
+
+**How it connects to closures:** normally a function's environment is thrown away when the function finishes. But `inner` still holds a reference to `outer()`'s environment, so JS keeps that environment alive. **That function + the environment it keeps = a closure.**
+
+**Interview one-liner:** *A lexical environment is a structure that holds a scope's variables (environment record) and a reference to its parent environment. The parent is fixed by where the code is written. Closures and the scope chain both work because of it.*
+
 Key points:
 - An inner function keeps access to its outer function's variables.
 - It remembers the scope where it was defined (lexical scope).
