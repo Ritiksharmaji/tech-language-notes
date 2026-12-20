@@ -8,12 +8,6 @@ Personal notes, progress logs, and practice code for the programming languages I
 | JavaScript | [`javascript/`](javascript/)  | GeeksforGeeks notes complete (8 sections + exercises) |
 | Java       | [`java/`](java/)              | GeeksforGeeks notes complete (17 sections + exercises) + JavaScript vs Java companions |
 
-## Personal projects (interview prep)
-
-| Project | Notes |
-|---------|-------|
-| Site Auto Matrix | [`personal-projects/site-auto-matrix/interview-prep.md`](personal-projects/site-auto-matrix/interview-prep.md): pitch, architecture, 33 interview Q&As |
-
 ## Repo layout
 
 ```
@@ -27,11 +21,9 @@ tech-language-notes/
 ├── javascript/
 │   ├── geeksforgeeks-notes/
 │   └── official-docs-notes/
-├── java/
-│   ├── geeksforgeeks-notes/
-│   └── official-docs-notes/
-└── personal-projects/
-    └── site-auto-matrix/       # interview prep for my own project
+└── java/
+    ├── geeksforgeeks-notes/
+    └── official-docs-notes/
 ```
 
 Add a new platform (e.g. `w3schools-notes/`, `youtube-notes/`) as another `<platform>-notes/` folder inside the language.
