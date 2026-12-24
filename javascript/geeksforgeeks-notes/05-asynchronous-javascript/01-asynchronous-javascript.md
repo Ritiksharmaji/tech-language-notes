@@ -8,14 +8,6 @@
 - **Asynchronous** code splits a slow task into two parts. You start it now, keep running the rest of the script, and handle the result **later** when it's ready. The waiting itself (timers, network, disk) is done by the runtime (browser / Node), not by your thread.
 - So JS is single-threaded but **non-blocking**. The [event loop](04-event-loop.md) decides when the "later" part gets to run.
 - How one thread can be non-blocking, step by step with an interview answer: [06-single-threaded-but-non-blocking.md](06-single-threaded-but-non-blocking.md)
-
-| | Synchronous | Asynchronous |
-|---|---|---|
-| Runs | in order, each line waits for the previous one | starts now, finishes later |
-| While waiting | nothing else can run | the rest of the script keeps going |
-| Result | returned directly | delivered to a callback / Promise |
-| Typical use | maths, loops, string work | timers, HTTP requests, file I/O, user events |
-
 - Three ways to handle "the result comes later". Each one builds on the previous:
 
 | Approach | Looks like | Note |
@@ -25,6 +17,61 @@
 | [async / await](05-async-await.md) | `const data = await load(id)` | syntax on top of Promises; reads like sync code (my addition: the article only covers callbacks and promises) |
 
 - An async operation **never** interrupts code that is already running. A 0 ms timer still waits until the current script has finished.
+
+## Difference between synchronous and asynchronous
+
+**Synchronous** code runs one line at a time, and each line waits for the one before it. **Asynchronous** code starts a slow task, moves on, and handles the result later.
+
+Think of a restaurant:
+- **Synchronous:** the waiter takes your order and stands in the kitchen until it's cooked. Everyone else waits.
+- **Asynchronous:** the waiter gives your order to the kitchen, serves other tables, and brings your food when it's ready.
+
+| | Synchronous | Asynchronous |
+|---|---|---|
+| Runs | in order, each line waits for the previous one | starts now, finishes later |
+| While waiting | nothing else can run | the rest of the script keeps going |
+| Result | returned directly | delivered to a callback / Promise |
+| Typical use | maths, loops, string work | timers, HTTP requests, file I/O, user events |
+
+**Synchronous example**
+```js
+console.log("1");
+console.log("2");
+console.log("3");
+// Output: 1, 2, 3
+```
+
+**Asynchronous example**
+```js
+console.log("1");
+setTimeout(() => console.log("2"), 1000);   // start a timer, don't wait
+console.log("3");
+// Output: 1, 3, then 2 after about a second
+```
+
+`3` prints before `2`, because JavaScript doesn't wait for the timer.
+
+**Is it asynchronous?**
+
+| Code | Async? | Why |
+|---|---|---|
+| `2 + 2`, a `for` loop | No | JavaScript does the work itself, right now |
+| `[1, 2].map(fn)` | No | It takes a callback, but runs it immediately |
+| `setTimeout(fn, 1000)` | Yes | The callback runs later |
+| `fetch("/api/users")` | Yes | The answer comes over the network |
+| A click handler | Yes | It runs when the user clicks |
+
+**`await` pauses only its own function**, not the whole program:
+```js
+async function demo() {
+  console.log("A");
+  await null;
+  console.log("C");
+}
+demo();
+console.log("B");
+// Output: A, B, C
+```
 
 ## Example
 ```js
